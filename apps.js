@@ -193,10 +193,10 @@ window.APPS = [
     items: [
       {
         name: "ZX Spectrum 48K",
-        desc: "A Spectrum emulator: Z80 CPU, attribute graphics, beeper sound, keyboard and Kempston joystick. Drop in your own .z80, .sna or .tap file and play.",
+        desc: "A Spectrum emulator: Z80 CPU, attribute graphics, beeper sound, keyboard and Kempston joystick. Boots into 48K BASIC, or drop in your own .z80, .sna or .tap file and play.",
         tags: ["Emulator", "Z80"],
         url: "/zx-spectrum-web/",
-        status: "soon",
+        status: "live",
         icon: "spectrum",
       },
     ],
