@@ -46,6 +46,14 @@ window.APPS = [
         icon: "mandelbrot",
       },
       {
+        name: "Mandelbrot Meets the Logistic Map",
+        desc: "The Mandelbrot set and the logistic map's bifurcation diagram on one shared axis. Watch period doublings line up with the bulbs and read off Feigenbaum's constant.",
+        tags: ["Chaos", "Maths"],
+        url: "/mandelbrot-logistic/",
+        status: "live",
+        icon: "logistic",
+      },
+      {
         name: "Zeta Atlas",
         desc: "Watch the zeros of the Riemann zeta function build the prime staircase, trace ζ up the critical strip, and see it across the whole complex plane.",
         tags: ["Number theory", "Maths"],
