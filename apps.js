@@ -187,4 +187,18 @@ window.APPS = [
       },
     ],
   },
+  {
+    group: "Retro computing",
+    blurb: "Old machines, rebuilt in the browser.",
+    items: [
+      {
+        name: "ZX Spectrum 48K",
+        desc: "A Spectrum emulator: Z80 CPU, attribute graphics, beeper sound, keyboard and Kempston joystick. Drop in your own .z80, .sna or .tap file and play.",
+        tags: ["Emulator", "Z80"],
+        url: "/zx-spectrum-web/",
+        status: "soon",
+        icon: "spectrum",
+      },
+    ],
+  },
 ];
