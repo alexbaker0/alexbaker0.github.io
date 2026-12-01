@@ -87,7 +87,7 @@ window.APPS = [
       },
       {
         name: "Wing Flow Lab",
-        desc: "Air flowing over a wing. Reshape the aerofoil and tilt it, and watch lift, drag and pitching moment change until it stalls.",
+        desc: "Air flowing over a wing. Fly an A380, 777, 737 and more: drop the flaps and slats, reshape the aerofoil, tilt it, and watch lift, drag and pitching moment change until it stalls.",
         tags: ["Physics", "Aerodynamics"],
         url: "/wing-flow/",
         status: "live",
