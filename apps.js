@@ -86,6 +86,14 @@ window.APPS = [
         icon: "pendulum",
       },
       {
+        name: "Wing Flow Lab",
+        desc: "Air flowing over a wing. Reshape the aerofoil and tilt it, and watch lift, drag and pitching moment change until it stalls.",
+        tags: ["Physics", "Aerodynamics"],
+        url: "/wing-flow/",
+        status: "live",
+        icon: "wing",
+      },
+      {
         name: "Self-Sorting Cells",
         desc: "Sorting algorithms rebuilt as independent cells, after Michael Levin's experiments in basal intelligence.",
         tags: ["Biology", "Algorithms"],
