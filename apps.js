@@ -196,6 +196,20 @@ window.APPS = [
     ],
   },
   {
+    group: "Music",
+    blurb: "Tools for playing.",
+    items: [
+      {
+        name: "Guitar Tuner",
+        desc: "A needle tuner for standard tuning at A440. Or strike one piano key and it retunes all six strings to match your piano. Install it on your phone to use offline.",
+        tags: ["Audio", "Phone app"],
+        url: "/guitar-tuner/",
+        status: "live",
+        icon: "tuner",
+      },
+    ],
+  },
+  {
     group: "Retro computing",
     blurb: "Old machines, rebuilt in the browser.",
     items: [
