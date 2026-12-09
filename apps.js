@@ -94,6 +94,14 @@ window.APPS = [
         icon: "wing",
       },
       {
+        name: "Navier–Stokes Flow Lab",
+        desc: "A 3D wind tunnel running on your graphics card. Place spheres, wings, plates and fans, spin or shake them, add heat and smoke, and watch wakes and vortex streets form while you measure drag and lift.",
+        tags: ["Physics", "Fluid dynamics", "3D"],
+        url: "/navier-stokes/",
+        status: "live",
+        icon: "flow",
+      },
+      {
         name: "Self-Sorting Cells",
         desc: "Sorting algorithms rebuilt as independent cells, after Michael Levin's experiments in basal intelligence.",
         tags: ["Biology", "Algorithms"],
