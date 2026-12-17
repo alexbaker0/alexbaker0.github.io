@@ -125,6 +125,22 @@ window.APPS = [
         status: "live",
         icon: "turing",
       },
+      {
+        name: "Langton's Ant",
+        desc: "One ant, two rules. Ten thousand steps of chaos, then it suddenly builds a road forever. Try many-colour rules, obstacles and several ants.",
+        tags: ["Artificial life", "Cellular automata"],
+        url: "/langtons-ant/",
+        status: "live",
+        icon: "ant",
+      },
+      {
+        name: "Physarum Lab",
+        desc: "A brainless slime mould builds transport networks. Thousands of particles follow and lay a trail; drop food, walls and light, or feed it the UK's cities.",
+        tags: ["Biology", "Simulation"],
+        url: "/physarum/",
+        status: "live",
+        icon: "physarum",
+      },
     ],
   },
   {
