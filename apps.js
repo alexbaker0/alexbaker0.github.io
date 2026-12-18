@@ -141,6 +141,14 @@ window.APPS = [
         status: "live",
         icon: "physarum",
       },
+      {
+        name: "Gene Circuit Lab",
+        desc: "Memory, clocks and decisions from a few genes. The toggle switch, the repressilator, Goodwin's feedback loop and the yeast cell cycle as Boolean logic.",
+        tags: ["Biology", "Dynamical systems"],
+        url: "/gene-circuits/",
+        status: "live",
+        icon: "genes",
+      },
     ],
   },
   {
