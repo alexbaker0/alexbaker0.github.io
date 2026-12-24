@@ -149,6 +149,14 @@ window.APPS = [
         status: "live",
         icon: "genes",
       },
+      {
+        name: "Two Neurons Ride a Bicycle",
+        desc: "Just two neurons steer a simulated bicycle, after Matthew Cook's paper. Give it a route, shove it, and watch the neurons learn by crashing or by copying.",
+        tags: ["Neural control", "Simulation"],
+        url: "/2neurons/",
+        status: "live",
+        icon: "bicycle",
+      },
     ],
   },
   {
